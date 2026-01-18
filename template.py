@@ -27,7 +27,9 @@ list_of_files = [
     "pyproject.toml",
     ".python-version",
     "setup.py",
-    "research/trials.ipynb"
+    "research/trials.ipynb",
+    "data/raw/.gitkeep",
+    "data/processed/.gitkeep"
 ]
 
 for filepath in list_of_files:

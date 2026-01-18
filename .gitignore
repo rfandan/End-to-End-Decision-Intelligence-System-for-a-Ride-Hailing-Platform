@@ -205,3 +205,19 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# --- Ride-Hailing Project Specifics ---
+
+# Ignore all data files but keep the directory structure (via .gitkeep)
+data/*
+!data/**/.gitkeep
+
+# Ignore ML model artifacts, logs, and experiments
+artifacts/
+logs/
+*.joblib
+*.pkl
+*.model
+
+# OS specific (Mac)
+.DS_Store
